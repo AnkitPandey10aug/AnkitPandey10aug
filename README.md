@@ -1,4 +1,4 @@
-<h1 align="center">Hi 👋, I'm Ankit Pandey</h1>
+<h1 align="center">Hi 👋, I'm Ankit Kumar</h1>
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&center=true&vCenter=true&width=650&lines=B.Tech+Computer+Science+Student;Aspiring+Software+Developer;Java+%7C+Python+%7C+Web+Development;DSA+%7C+Problem+Solving;Always+Learning+New+Things!" alt="Typing SVG" />
